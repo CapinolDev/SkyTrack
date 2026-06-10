@@ -1,0 +1,14 @@
+# Binaries and tracking data
+skytrack
+skyblock_data.json
+
+# Debian packaging artifacts
+skytrack-pkg/
+*.deb
+*.tar.gz
+
+# Development environment & OS noise
+.DS_Store
+.idea/
+.vscode/
+*.log
